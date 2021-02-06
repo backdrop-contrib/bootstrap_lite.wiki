@@ -4,6 +4,7 @@ Here are list of the current Bootswatch themes.
 
 * Default
 * Cerulean
+  * http://netdna.bootstrapcdn.com/bootswatch/3.3.5/cerulean/bootstrap.min.css
 * Cosmo
 * Cyborg
 * Darkly
